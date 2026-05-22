@@ -83,7 +83,7 @@ Credit-Risk-Analysis/
 └── README.md
 
 ## Dashboard Preview
-![Dashboard](outputs/Credit_Risk_Dashboard_Screenshot.png)
+![Dashboard](outputs/Credit_Risk_Dashboard_Screenshot.png.png)
 
 ## Author
 **Mokshit Yadav**
